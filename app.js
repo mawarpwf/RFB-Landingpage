@@ -1,4 +1,4 @@
-const WA_URL='https://wa.link/2c9u1z';
+const WA_URL='https://wa.me/6281383217146';
 const supabaseUrl=''; // Isi setelah membuat project Supabase
 const supabaseAnonKey=''; // Isi dengan anon/public key Supabase, jangan pernah gunakan service_role key di browser
 const fallbackProducts=[
