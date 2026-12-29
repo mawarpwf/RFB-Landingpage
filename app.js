@@ -1,6 +1,6 @@
 const WA_URL='https://wa.me/6281383217146';
-const supabaseUrl=''; // Isi setelah membuat project Supabase
-const supabaseAnonKey=''; // Isi dengan anon/public key Supabase, jangan pernah gunakan service_role key di browser
+const supabaseUrl='https://auudniraxaqpyknpxfcl.supabase.co'; // Isi setelah membuat project Supabase
+const supabaseAnonKey='sb_publishable_veMsxC9NZlavvn4AfVHM4g_BonClH1k'; // Isi dengan anon/public key Supabase, jangan pernah gunakan service_role key di browser
 const fallbackProducts=[
  {name:'Cake Ulang Tahun',category:'Cake Ulang Tahun',description:'Desain spesial untuk hari istimewa.',price_label:'Hubungi untuk harga',image_url:'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80'},
  {name:'Brownies',category:'Brownies & Dessert',description:'Teman manis untuk setiap suasana.',price_label:'Hubungi untuk harga',image_url:'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80'},
