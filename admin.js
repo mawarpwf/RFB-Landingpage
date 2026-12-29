@@ -1,5 +1,5 @@
 const SUPABASE_URL='https://auudniraxaqpyknpxfcl.supabase.co';
-const SUPABASE_ANON_KEY=''; // Tempel anon/public key dari Supabase Project Settings > API. JANGAN gunakan service_role.
+const SUPABASE_ANON_KEY='sb_publishable_veMsxC9NZlavvn4AfVHM4g_BonClH1k'; // Tempel anon/public key dari Supabase Project Settings > API. JANGAN gunakan service_role.
 const BUCKET='romeo-gallery';
 const MAX_PHOTO_SIZE=5*1024*1024;
 const loginPanel=document.querySelector('#loginPanel');
